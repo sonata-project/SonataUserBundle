@@ -60,7 +60,7 @@ final class DeactivateUserCommandTest extends KernelTestCase
         $user = $this->refreshUser($user);
 
         static::assertFalse($user->isEnabled());
-        static::assertStringContainsString('User "sonata-user-test" has been activated.', $this->commandTester->getDisplay());
+        static::assertStringContainsString('User "sonata-user-test" has been deactivated.', $this->commandTester->getDisplay());
     }
 
     private function prepareData(string $username, bool $enabled): UserInterface
