@@ -60,7 +60,7 @@ final class DeactivateUserCommand extends Command
 
         $this->userManager->save($user);
 
-        $output->writeln(\sprintf('User "%s" has been activated.', $username));
+        $output->writeln(\sprintf('User "%s" has been deactivated.', $username));
 
         return 0;
     }
